@@ -49,7 +49,7 @@ Este projeto foi construído utilizando as seguintes tecnologias e conceitos do 
 ## 🚀 Como Executar
 ``` bash
 # 1. Clone o repositório
-git clone https://github.com/CarlosH-Santiago/CombustionCarApp.git
+git clone https://github.com/CarlosH-Santiago/CombustionCarApp_DIO_Cognizant.git
 
 # 2. Abra o projeto no Android Studio
 
