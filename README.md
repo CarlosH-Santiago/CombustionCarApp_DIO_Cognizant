@@ -12,7 +12,7 @@ O objetivo do aplicativo é listar informações sobre carros a partir de uma AP
 
 | Tela Principal (Lista de Carros) | Tela de Favoritos | Tela de Cálculo de Autonomia |
 | :------------------------------: | :---------------: | :--------------------------: |
-| <img width="220" height="1600" alt="Screenshot_20260124_030340" src="https://github.com/user-attachments/assets/2f0247da-403a-4669-8ee6-4d2667ff41db" />|<img width="220" height="1600" alt="Screenshot_20260124_030428" src="https://github.com/user-attachments/assets/03d9b2f7-cf69-4dde-97aa-2e69dcdd21aa" />| <img width="220" height="1600" alt="Screenshot_20260124_030506" src="https://github.com/user-attachments/assets/7cf9577a-b4e5-4c92-b889-8733a742af67" />|
+| <img width="220" height="600" alt="Screenshot_20260124_030340" src="https://github.com/user-attachments/assets/2f0247da-403a-4669-8ee6-4d2667ff41db" />|<img width="220" height="600" alt="Screenshot_20260124_030428" src="https://github.com/user-attachments/assets/03d9b2f7-cf69-4dde-97aa-2e69dcdd21aa" />| <img width="220" height="600" alt="Screenshot_20260124_030506" src="https://github.com/user-attachments/assets/7cf9577a-b4e5-4c92-b889-8733a742af67" />|
 
 ## ✨ Funcionalidades
 
